@@ -1,0 +1,11 @@
+name: stomata_env_step2
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.9.18
+  - numpy=1.23.5
+  - pip
+  - pip:
+      - opencv-python
